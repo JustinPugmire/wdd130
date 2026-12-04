@@ -44,7 +44,7 @@ header {
     background-color: #c96d00;
 }
 
-.title-section {
+.title-section { 
     width: 95%;
     display:grid;
     grid-template-columns: 1fr 1fr;
@@ -55,8 +55,6 @@ header {
 }
 
 .title {
-    grid-column: 1/2;
-    grid-row: 1;
     max-width: 95%;
     text-align: center;
 }
@@ -64,6 +62,12 @@ header {
 h1 {
     font-family: Fraunces, Roboto;
     font-size: 3rem;
+}
+
+.recipe-subtitle {
+    text-align: center;
+    font-family: Fraunces, Roboto;
+    font-size: 2rem;
 }
 
 .btn {
@@ -145,6 +149,107 @@ h1 {
     border-radius: 3px;
 }
 
+.recipe-image-block-1 {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    width: 70%;
+    column-gap: 25px;
+    background-color: #b7c8d2;
+    margin-inline: auto;
+    justify-items: center;
+    padding: 10px;
+    padding-top: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.recipe-image-1, .recipe-image-2, .recipe-image-3, .recipe-image-4, .recipe-image-5, .recipe-image-6, .recipe-image-7, .recipe-image-8, .recipe-image-9, .recipe-image-10, .recipe-image-11, .recipe-image-12 {
+    width: 95%;
+    padding: 10px;
+    border: 3px solid black;
+    margin-bottom: 15px;
+}
+
+.recipe-image-1-direct, .recipe-image-2-direct, .recipe-image-3-direct, .recipe-image-4-direct, .recipe-image-5-direct, .recipe-image-6-direct, .recipe-image-7-direct, .recipe-image-8-direct, .recipe-image-9-direct, .recipe-image-10-direct, .recipe-image-11-direct, .recipe-image-12-direct {
+    width: 100%;
+}
+
+.recipe-caption {
+    font-family: Nunito, Roboto;
+    font-size: 1.15em;
+    text-decoration: underline;
+}
+
+.dish-name {
+    font-family: Fraunces, Roboto;
+    font-size: 1.5em;
+}
+
+.recipe-text {
+    font-family: Nunito, Roboto;
+    font-size: 1em;
+}
+
+.recipe-image-1 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.recipe-image-2 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.recipe-image-3 {
+    grid-column: 3;
+    grid-row: 1;
+}
+.recipe-image-4 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.recipe-image-5 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.recipe-image-6 {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.recipe-image-7 {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.recipe-image-8 {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.recipe-image-9 {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+.recipe-image-10 {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+.recipe-image-11 {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+.recipe-image-12 {
+    grid-column: 3;
+    grid-row: 4;
+}
+
 .pantry-subtitle-container {
     margin-top: 20px;
     text-align: center;
@@ -160,6 +265,38 @@ h1 {
     font-size: 2em;
     color: rgb(232, 231, 231);
     max-width: 100%;
+}
+
+.guide-pantry-staples-subtitle {
+    display: inline-block;
+    padding: 12px 35%;
+    background-color: #312d24;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: Fraunces, Roboto;
+    font-size: 2em;
+    color: rgb(232, 231, 231);
+    max-width: 100%;
+}
+
+.guide-pantry-staples-subtitle-2 {
+    display: inline-block;
+    padding: 12px 30%;
+    background-color: #312d24;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: Fraunces, Roboto;
+    font-size: 2em;
+    color: rgb(232, 231, 231);
+    max-width: 100%;
+}
+
+.guide-paragraph {
+    width: 65%;
+    text-align: center;
+    margin-inline: auto;
+    font-family: Nunito, Roboto;
+    font-size: 1.5em;
 }
 
 .pantry-staples-subtitle:hover {
