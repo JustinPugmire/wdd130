@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body {
+    text-align: center;
+    font-family: Nunito, Roboto;
+    width: 80%;
+    margin-inline: auto;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+h3 {
+    font-size: 28px;
+}
+
+p {
+    font-size: 24px;
+}
+
+a {
+    font-size: 24px;
+}
+
+.divider {
+    width: 95%;
+    margin-top: 20px;
+    height: 4px;
+    background-color: #c96d00;
+}
